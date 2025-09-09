@@ -31,10 +31,10 @@
 
     <!-- HERO / BANNER -->
     <section class="hero">
-      <div class="grid grid-cols-3 items-center">
+      <div class="md:grid md:grid-cols-3 flex flex-wrap items-center">
         <!-- placeholder leaves -->
-        <img src="./assets/hero-leaf1.png" alt="" />
-        <div class="text-center">
+        <img src="./assets/hero-leaf1.png" alt="" class="bg-fixed" />
+        <div class="text-center m-auto z-20">
           <h1>Plant a Tree, Grow a Future</h1>
           <p>
             Join our mission to plant trees and make the Earth greener for
@@ -42,7 +42,7 @@
           </p>
           <button class="btn accent" id="hero-cta">Get Involved</button>
         </div>
-        <img src="./assets/hero-leaf2.png" alt="" />
+        <img src="./assets/hero-leaf2.png" alt="" class="md:block hidden" />
       </div>
     </section>
 
@@ -78,7 +78,7 @@
     </main>
 
     <!-- ABOUT -->
-    <section id="about" class="container m-auto mt-20">
+    <section id="about" class="md:container w-full px-5 m-auto mt-20">
       <h3 class="text-2xl font-semibold text-center">About the Campaign</h3>
       <div class="grid md:grid-cols-2 items-center mt-10">
         <img src="./assets/about.png" alt="campaign image" />
@@ -104,7 +104,7 @@
     <section class="m-auto mt-20 py-20 bg-(--green-200)">
       <h3 class="text-2xl font-semibold text-center">Our Impact</h3>
       <div
-        class="container m-auto flex gap-x-8 items-center justify-center mt-10"
+        class="md:container w-full px-5 m-auto grid md:grid-cols-3 gap-8 items-center justify-center mt-10"
       >
         <div class="impact-card">
           <strong>500K+</strong><span>Trees Planted</span>
@@ -119,7 +119,7 @@
     </section>
 
     <footer class="site-footer bg-[#166534]">
-      <div class="container m-auto footer-inner">
+      <div class="md:container w-full px-5 m-auto footer-inner">
         <!-- FORM & FOOTER -->
         <section class="w-96 m-auto py-10">
           <h3 class="text-2xl text-center">Plant a Tree Today</h3>
